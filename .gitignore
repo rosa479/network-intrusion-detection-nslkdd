@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+*.pyc
+# raw data is large; document the download in README instead
+data/raw/*.txt
+reports/preds_*.csv
